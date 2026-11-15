@@ -61,6 +61,12 @@ To contribute, please follow the steps below:
 
 ---
 
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=flutils/flcleaner&type=date&legend=top-left)](https://www.star-history.com/?repos=flutils%2Fflcleaner&type=date&legend=top-left)
+
+---
+
 #### ⚖️ Copyrights, License etc
 
 We own all copyrights to the user interface and product design.
