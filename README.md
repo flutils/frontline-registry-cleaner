@@ -59,10 +59,6 @@ To contribute, please follow the steps below:
 3. Commit your local repo and push to your remote repository
 4. Create a PR to bring the new changes into our master branch
 
----
-
-## ⭐ Star History
-
 [![Star History Chart](https://api.star-history.com/chart?repos=flutils/flcleaner&type=date&legend=top-left)](https://www.star-history.com/?repos=flutils%2Fflcleaner&type=date&legend=top-left)
 
 ---
